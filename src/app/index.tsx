@@ -1,3 +1,4 @@
+import { SymbolView } from 'expo-symbols';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import Tela from '@/components/Tela';
@@ -21,7 +22,7 @@ export default function Home() {
               if (item.rota) router.push(item.rota);
             }}
           >
-            <Text style={styles.cardIcone}>{item.icone}</Text>
+            <SymbolView name={item.icone} size={44} tintColor={Cores.branco} />
             <Text style={styles.cardTexto}>{item.nome}</Text>
           </Pressable>
         ))}

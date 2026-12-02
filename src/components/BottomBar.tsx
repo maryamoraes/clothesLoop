@@ -1,3 +1,4 @@
+import { SymbolView } from 'expo-symbols';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -18,7 +19,7 @@ export default function BottomBar() {
             if (item.rota) router.push(item.rota);
           }}
         >
-          <Text style={styles.icone}>{item.icone}</Text>
+          <SymbolView name={item.icone} size={28} tintColor="#000" />
           <Text style={styles.label}>{item.nome}</Text>
         </Pressable>
       ))}
